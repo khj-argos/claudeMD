@@ -67,6 +67,23 @@
   - 변수명, 함수명 (Variable names, function names)
   - DB 필드 → snake_case가 권장되지만, 이미 대부분의 필드가 camelCase이므로 기조 유지
 
+### SOLID 원칙
+
+1. **Single Responsibility Principle (단일 책임 원칙)**
+   - 클래스는 하나의 책임만 가져야 하며, 변경 사유도 하나여야 한다.
+
+2. **Open/Closed Principle (개방-폐쇄 원칙)**
+   - 확장에는 열려 있고, 수정에는 닫혀 있어야 한다.
+
+3. **Liskov Substitution Principle (리스코프 치환 원칙)**
+   - 자식 클래스는 부모 클래스를 대체할 수 있어야 한다.
+
+4. **Interface Segregation Principle (인터페이스 분리 원칙)**
+   - 불필요한 인터페이스를 강요하지 말 것. 클라이언트에 맞게 인터페이스를 분리해야 한다.
+
+5. **Dependency Inversion Principle (구현 말고 추상에 의존)**
+   - 구현(구체 클래스)에 의존하지 말고, 인터페이스/추상에 의존하라.
+
 ---
 
 ## 4. REST API Design
