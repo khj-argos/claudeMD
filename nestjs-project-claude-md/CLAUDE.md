@@ -30,6 +30,20 @@
 
 ---
 
+## AI Assistant Guidelines
+
+1. **Plan Before Code**: Before writing any code, describe your approach and wait for approval. Always ask clarifying questions before writing any code if requirements are ambiguous.
+
+2. **Limit Scope**: If a task requires changes to more than 3 files, stop and break it into smaller tasks first.
+
+3. **Identify Risks**: After writing code, list what could break and suggest tests to cover it.
+
+4. **Bug Fix with Tests**: When there's a bug, start by writing a test that reproduces it, then fix it until the test passes.
+
+5. **Learn from Corrections**: Every time I correct you, add a new rule to the CLAUDE.md file so it never happens again.
+
+---
+
 ## 1. Package Manager
 
 **CRITICAL: Always use the same package manager consistently**
